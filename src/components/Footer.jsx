@@ -97,7 +97,7 @@ export default function Footer() {
           <p className="text-[12px] sm:text-[13px] text-[#8b86c4]">
             Design by{" "}
             <a
-              href="https://www.linkedin.com/in/qais23"
+              href="https://www.linkedin.com/in/mohalam"
               target="_blank"
               rel="noopener noreferrer"
               className="font-semibold text-[#c4b5fd] hover:text-[#ff4d6d] transition-colors duration-200"
