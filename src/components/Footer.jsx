@@ -102,7 +102,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               className="font-semibold text-[#c4b5fd] hover:text-[#ff4d6d] transition-colors duration-200"
             >
-              Qais
+              zahid
             </a>
           </p>
         </div>
